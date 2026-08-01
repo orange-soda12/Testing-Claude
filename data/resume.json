@@ -1,0 +1,88 @@
+{
+  "name": "Janani Venkatachalam",
+  "headline": "Enterprise Platforms · Accessibility (WCAG 2.1) · Design Systems",
+  "summary": "UX Designer with experience across enterprise SaaS, brand, and interaction design. Currently designs registration and setup flows for enterprise customers at ON24, building accessibility (WCAG 2.1) and multilingual support into complex, regulated product experiences. Built ON24's first modular Figma design system for admin platforms, improving consistency and reducing delivery time by 25%. Background spans product/UX design, design systems, and earlier brand design work in India.",
+  "experience": [
+    {
+      "role": "UX Designer",
+      "company": "ON24.com",
+      "location": "San Francisco",
+      "start": "2021-02",
+      "end": "Present",
+      "emphasis": "now",
+      "bullets": [
+        "Simplified complex registration and setup flows to work equally well for simple events and highly customized enterprise use cases.",
+        "Redesigned the registration builder used by enterprise customers, including healthcare and life sciences teams, with built-in support for legal disclaimers, consent flows, and regulated content for pharmaceutical and health education events.",
+        "Focused on reducing friction in setup by clarifying defaults, labels, and edge cases that often caused confusion for customers.",
+        "Built ON24's first modular Figma design system for admin platforms, adopted across the design team to improve consistency and reduce delivery time by 25%.",
+        "Built accessibility into designs, meeting WCAG 2.1 standards across multilingual experiences (15+ languages).",
+        "Designed with real-world constraints in mind, including responsive behavior for different devices, content expansion, and HTML/CSS limitations.",
+        "Collaborated with product and engineering in JIRA-managed sprints, explaining design tradeoffs to stakeholders."
+      ]
+    },
+    {
+      "role": "UX Designer",
+      "company": "Togglehead",
+      "location": "Mumbai",
+      "start": "2019-02",
+      "end": "2019-05",
+      "bullets": [
+        "Led cross-functional team to launch a wellness brand site, expanding presence across Asia & Europe."
+      ]
+    },
+    {
+      "role": "Brand Designer",
+      "company": "RK Swamy BBDO",
+      "location": "Chennai",
+      "start": "2015-12",
+      "end": "2018-01",
+      "emphasis": "early",
+      "bullets": [
+        "Launched M&M's in India through nationwide campaigns, boosting in-store sales."
+      ]
+    }
+  ],
+  "skills": [
+    "Figma",
+    "Framer",
+    "ProtoPie",
+    "Lottie",
+    "Adobe Creative Suite",
+    "Product/UX Design",
+    "Interaction Design",
+    "Design Systems",
+    "Generative AI",
+    "Accessibility",
+    "Claude Code",
+    "vibe coding"
+  ],
+  "education": [
+    {
+      "school": "California College of the Arts",
+      "degree": "M.Des",
+      "field": "Interaction Design",
+      "start": "2019",
+      "end": "2020"
+    },
+    {
+      "school": "École Intuit Lab",
+      "degree": "Diploma",
+      "field": "UX",
+      "start": null,
+      "end": "2018"
+    },
+    {
+      "school": "Madras University",
+      "degree": "B.Sc",
+      "field": "Visual Communication",
+      "start": "2012",
+      "end": "2015"
+    }
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/jananivenkatachalam/",
+    "github": null,
+    "portfolio": null,
+    "email": "design.janani@gmail.com"
+  }
+}
